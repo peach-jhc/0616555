@@ -1,0 +1,14 @@
+logging:
+  pattern:
+    dateformat: MM-dd HH:mm:ss:SSS
+spring:
+  rabbitmq:
+    host: 192.168.100.128 # 你的虚拟机IP
+    port: 5672 # 端口
+    virtual-host: hmall # 虚拟主机
+    username: hmall # 用户名
+    password: 99jhcfgm # 密码
+    checkout-timeout: 1s # 超时时间 阻塞式重连
+    template:
+      retry:
+        enabled: true
