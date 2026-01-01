@@ -31,4 +31,10 @@ public class FanoutConfiguration {
         return BindingBuilder.bind(fanoutQueue20()).to(fanoutConfiguration1());
     }
 
+
+    @Bean//创建绑定关系
+    public Binding fanoutBinding21(){
+        return BindingBuilder.bind(fanoutQueue20()).to(fanoutConfiguration1());
+    }
+
 }
